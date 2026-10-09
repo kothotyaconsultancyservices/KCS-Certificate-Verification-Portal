@@ -37,6 +37,20 @@ document.addEventListener('DOMContentLoaded', () => {
             photoUrl: 'https://drive.google.com/file/d/1fiU3NxJqII3l8XxlE3aeuQiDx_xDPfFR/view?usp=sharing',
             photoImgUrl: 'https://drive.google.com/thumbnail?id=1fiU3NxJqII3l8XxlE3aeuQiDx_xDPfFR&sz=w400',
             certUrl: 'https://drive.google.com/file/d/1Pl6HnHflO_ZW3CRhdtI9JPtOAARbSqRO/view?usp=sharing'
+        },
+        'KCS-INT-2026-070': {
+            name: 'Harshit Sharma',
+            fatherName: 'Rakesh Kumar Sharma',
+            course: 'BSC Science part 3, Semester 6',
+            college: 'Shree Maharaja Vinayak P.G. College',
+            role: 'Content Writer',
+            duration: '12 March 2026 - 25 April 2026',
+            rollNo: '5809318',
+            enrollmentNo: '2024/110530',
+            issueDate: '30 May 2026',
+            photoUrl: 'https://drive.google.com/file/d/1xPcLR8JsBxzSD8siJJVkZj-IFFbv66ca/view?usp=sharing',
+            photoImgUrl: 'https://drive.google.com/thumbnail?id=1xPcLR8JsBxzSD8siJJVkZj-IFFbv66ca&sz=w400',
+            certUrl: 'https://drive.google.com/file/d/1pxnSEHfiyLle5GIoMP0VdNv62rkGxIRl/view?usp=sharing'
         }
     };
 
@@ -63,9 +77,11 @@ document.addEventListener('DOMContentLoaded', () => {
             verifyBtn.classList.remove('loading');
             input.disabled = false;
 
-            if (mockDatabase[certId]) {
+            const normalizedId = certId.replace(/\s*-\s*/g, '-');
+            const record = mockDatabase[normalizedId] || mockDatabase[certId];
+            if (record) {
                 // Success
-                showResult(certId, mockDatabase[certId]);
+                showResult(mockDatabase[normalizedId] ? normalizedId : certId, record);
             } else {
                 // Error
                 showError();
@@ -150,5 +166,13 @@ document.addEventListener('DOMContentLoaded', () => {
         errorTimeout = setTimeout(() => {
             errorMessage.classList.add('hidden');
         }, 3000);
+    }
+
+    // Auto-verify if ID provided in URL parameters (e.g., ?id=KCS-INT-2026-070)
+    const urlParams = new URLSearchParams(window.location.search);
+    const paramId = urlParams.get('id') || urlParams.get('cert') || urlParams.get('certId');
+    if (paramId) {
+        input.value = paramId;
+        form.dispatchEvent(new Event('submit'));
     }
 });
