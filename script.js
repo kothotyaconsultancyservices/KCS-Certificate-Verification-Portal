@@ -65,6 +65,20 @@ document.addEventListener('DOMContentLoaded', () => {
             photoUrl: 'https://drive.google.com/file/d/144iUrJmZBQXxy6DIykUYKGT_EytKxii8/view?usp=sharing',
             photoImgUrl: 'https://drive.google.com/thumbnail?id=144iUrJmZBQXxy6DIykUYKGT_EytKxii8&sz=w400',
             certUrl: 'https://drive.google.com/file/d/1oj7uo11x3Ik14Eq00WfKdJikcpc9OrwY/view?usp=sharing'
+        },
+        'KCS-INT-2026-072': {
+            name: 'Manish Bairwa',
+            fatherName: 'Ramavtar Bairwa',
+            course: 'BTech CSE AI-DS',
+            college: 'Vivekananda Global University',
+            role: 'WordPress Developer',
+            duration: '1 October 2026 - 31 December 2026',
+            rollNo: '25tec2aids034',
+            enrollmentNo: 'Not Applicable',
+            issueDate: '31 December 2026',
+            photoUrl: 'https://drive.google.com/file/d/1FJ0JlDwCm3ehT1fITdQ3Se9LZOiblk3r/view?usp=sharing',
+            photoImgUrl: 'https://drive.google.com/thumbnail?id=1FJ0JlDwCm3ehT1fITdQ3Se9LZOiblk3r&sz=w400',
+            certUrl: 'https://drive.google.com/file/d/1rlvus0itYX5lDACFVW9bzxyFnzYiwPOd/view?usp=sharing'
         }
     };
 
