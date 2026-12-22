@@ -51,6 +51,20 @@ document.addEventListener('DOMContentLoaded', () => {
             photoUrl: 'https://drive.google.com/file/d/1xPcLR8JsBxzSD8siJJVkZj-IFFbv66ca/view?usp=sharing',
             photoImgUrl: 'https://drive.google.com/thumbnail?id=1xPcLR8JsBxzSD8siJJVkZj-IFFbv66ca&sz=w400',
             certUrl: 'https://drive.google.com/file/d/1pxnSEHfiyLle5GIoMP0VdNv62rkGxIRl/view?usp=sharing'
+        },
+        'KCS-INT-2026-071': {
+            name: 'Sumit Sen',
+            fatherName: 'Pawan Kumar Sen',
+            course: 'BTech CSE AI-DS',
+            college: 'JECRC University',
+            role: 'WordPress Developer',
+            duration: '1 October 2026 - 31 December 2026',
+            rollNo: '25CON0178',
+            enrollmentNo: 'Not Applicable',
+            issueDate: '31 December 2026',
+            photoUrl: 'https://drive.google.com/file/d/144iUrJmZBQXxy6DIykUYKGT_EytKxii8/view?usp=sharing',
+            photoImgUrl: 'https://drive.google.com/thumbnail?id=144iUrJmZBQXxy6DIykUYKGT_EytKxii8&sz=w400',
+            certUrl: 'https://drive.google.com/file/d/1oj7uo11x3Ik14Eq00WfKdJikcpc9OrwY/view?usp=sharing'
         }
     };
 
